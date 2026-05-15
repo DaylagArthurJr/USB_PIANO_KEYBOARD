@@ -1,0 +1,2 @@
+[console_scripts]
+usb-piano = usb_piano.main:main

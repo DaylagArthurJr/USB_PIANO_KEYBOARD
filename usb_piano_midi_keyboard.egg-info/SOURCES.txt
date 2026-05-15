@@ -1,0 +1,9 @@
+setup.py
+usb_piano/__init__.py
+usb_piano/main.py
+usb_piano_midi_keyboard.egg-info/PKG-INFO
+usb_piano_midi_keyboard.egg-info/SOURCES.txt
+usb_piano_midi_keyboard.egg-info/dependency_links.txt
+usb_piano_midi_keyboard.egg-info/entry_points.txt
+usb_piano_midi_keyboard.egg-info/requires.txt
+usb_piano_midi_keyboard.egg-info/top_level.txt

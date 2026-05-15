@@ -1,0 +1,49 @@
+USB PIANO MIDI KEYBOARD - OFFICIAL USER MANUAL
+1. HARDWARE ASSEMBLY (Wiring)
+This project uses the CH341A USB Interface in Parallel (MEM) Mode.
+
+Input Buttons (The Keyboard Keys)
+Connect 5 push-buttons between the following pins and GND. No external resistors are required.
+
+C / G Note: Pin ERR
+
+D / A Note: Pin PEMP
+
+E / B Note: Pin INT
+
+F / C5 Note: Pin SLCT
+
+SHIFT Toggle: Pin WAIT (Press once to switch between Low and High notes)
+
+Visual Display (The LEDs)
+To show which note is playing, connect a 74HC595 Shift Register to drive your 8 LEDs:
+
+Data (DS): Connect to Pin D0
+
+Clock (SH_CP): Connect to Pin D1
+
+Latch (ST_CP): Connect to Pin D2
+
+Note: Ensure each LED has a 220Ω resistor to prevent burnout.
+
+2. SOFTWARE OPERATION
+Free Play Mode
+Standard Keys: Play notes C, D, E, F.
+
+Shift Keys: Press the SHIFT button once to switch your keys to G, A, B, C5.
+
+Tutorial Mode
+Select a song from the menu.
+
+The screen and physical LEDs will show you which note to press.
+
+The program will wait for the correct input before moving to the next note.
+
+Once the song is finished, the software will play the full melody back to you!
+
+3. TECHNICAL TROUBLESHOOTING
+Device Not Found: Ensure the CH341A is set to Parallel/Interface mode and the driver is installed.
+
+Architecture Error: The program includes an auto-switcher. If it doesn't start, ensure Python 3.11 (32-bit) is installed on the system.
+
+No Sound: This app requires Pygame. If you are running the source code, run pip install -r requirements.txt. 
